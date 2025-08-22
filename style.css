@@ -33,23 +33,23 @@
 }
 
 body {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
+    display: flex;
     justify-content: center;
     align-items: center;
     font-family: 'barlow-600', sans-serif;
-    width:100vw;
+    width:100%;
     background-color: var(--grey-100);
     margin: auto;
     padding: 2rem;    
 }
 
 main {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
     justify-content: center;
     align-items: center;
-    margin: 5.5rem auto;
+    margin: auto;
     
 }
 
@@ -194,6 +194,7 @@ figcaption p {
     body {
         padding: auto;
         margin: auto;
+        height: 100vh;
     }
 
     .wrapper {
